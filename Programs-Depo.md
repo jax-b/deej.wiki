@@ -15,6 +15,8 @@ Here is a list of all the programs i have found in my travels
 | Name | Process |
 |:---|---:|
 | Twitch | TwitchUI.exe |
+| Hulu | HuluLLC.HuluPlus_2.5.5.0_neutral__fphbd361v8tya |
+| Netflix | 4DF9E0F8.Netflix_6.96.725.0_x64__mcm4njqhnhss8 |
 ## Chat
 | Name | Process |
 |:---|---:|
