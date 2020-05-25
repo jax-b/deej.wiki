@@ -33,6 +33,6 @@ Here i a list of all the programs i have found in my travels
 | DOOM (2016) | DOOMx64.exe |
 | Resident Evil 2 (2019) | re2.exe |
 | Kerbal Space Program | KSP_x64.exe |
-| ReCore.exe | ReCore |
-| CrashBandicootNSaneTrilogy.exe | Crash Bandicoot Trilogy |
-| DeadByDaylight-Win64-Shipping.exe | Dead By Daylight |
+| ReCore | ReCore.exe |
+| Crash Bandicoot Trilogy | CrashBandicootNSaneTrilogy.exe |
+| Dead By Daylight | DeadByDaylight-Win64-Shipping.exe  |
