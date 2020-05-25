@@ -8,7 +8,7 @@ This is a showcase of `deej` versions built by people around the world. If you b
 
 This build features a very neat 3D-printed enclosure to fit the sliders, and uses an Arduino Nano board.
 
-![/u/Aithorn](./assets/community-builds/aithorn.jpg)
+![/u/Aithorn](https://github.com/jax-b/deej/raw/master/assets/community-builds/aithorn.jpg)
 
 ## [Bupher](https://github.com/Bupher)
 
