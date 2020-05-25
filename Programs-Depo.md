@@ -10,6 +10,7 @@ Here i a list of all the programs i have found in my travels
 | Name | Process |
 |:---|---:|
 | Spotify | spotify.exe |
+| Groove Music (Windows Builtin) | Microsoft.ZuneMusic_10.20032.12611.0_x64__8wekyb3d8bbwe |
 ## Chat
 | Name | Process |
 |:---|---:|
