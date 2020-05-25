@@ -1,21 +1,32 @@
 Here i a list of all the programs i have found in my travels
 
 ## Browsers
-`firefox.exe # Firefox`
-`chrome.exe # Chrome`
+
+| Name | Process |
+|:---|---:|
+| FireFox | firefox.exe |
+| Chrome | chrome.exe|
 ## Music
+| Name | Process |
+|:---|---:|
+| Spotify | spotify.exe |
 ## Chat
+| Name | Process |
+|:---|---:|
+| Discord | discord.exe |
 ## Games
-`Astro-UWP64-Shipping.exe # Astroneer`
-'''MoonMan.exe                # } MoonMan
-`MoonMan-Win64-Shipping.exe # } '''`
-`SporeApp.exe # Spore`
-`pathofexile_x64.exe # Path Of Exile`
-`rocketleague.exe # Rocket Leauge`
-`quantumbreak.exe # Quantum Break`
-`DOOMx64.exe # DOOM`
-`re2.exe # Resident Evil 2`
-`KSP_x64.exe # Kerbal Space Program`
-`ReCore.exe # ReCore`
-`CrashBandicootNSaneTrilogy.exe # Crash Bandicoot`
-`DeadByDaylight-Win64-Shipping.exe # Dead By Daylight	 	`
+| Name | Process |
+|:---|---:|
+| Astroneer | Astro-UWP64-Shipping.exe |
+| MoonMan | MoonMan.exe |
+| | MoonMan-Win64-Shipping.exe |
+| Spore | SporeApp.exe  |
+| Path Of Exile | pathofexile_x64.exe |
+| Rocket League | rocketleague.exe |
+| Quantum Break | quantumbreak.exe |
+| DOOM (2016) | DOOMx64.exe |
+| Resident Evil 2 (2019) | re2.exe |
+| Kerbal Space Program | KSP_x64.exe |
+| ReCore.exe | ReCore |
+| CrashBandicootNSaneTrilogy.exe | Crash Bandicoot Trilogy |
+| DeadByDaylight-Win64-Shipping.exe | Dead By Daylight |
