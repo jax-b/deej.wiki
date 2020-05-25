@@ -11,10 +11,15 @@ Here i a list of all the programs i have found in my travels
 |:---|---:|
 | Spotify | spotify.exe |
 | Groove Music (Windows Builtin) | Microsoft.ZuneMusic_10.20032.12611.0_x64__8wekyb3d8bbwe |
+## Media
+| Name | Process |
+|:---|---:|
+| Twitch | TwitchUI.exe |
 ## Chat
 | Name | Process |
 |:---|---:|
 | Discord | discord.exe |
+| TeamSpeak | ts3client_win64.exe |
 ## Games
 | Name | Process |
 |:---|---:|
