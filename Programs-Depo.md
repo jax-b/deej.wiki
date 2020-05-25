@@ -20,6 +20,9 @@ Here i a list of all the programs i have found in my travels
 |:---|---:|
 | Discord | discord.exe |
 | TeamSpeak | ts3client_win64.exe |
+| Microsoft Teams | Teams.exe |
+| Skype | SkypeApp.exe |
+| Skype for Business | lync.exe |
 ## Games
 | Name | Process |
 |:---|---:|
