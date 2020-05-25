@@ -16,7 +16,7 @@ This build features a very neat 3D-printed enclosure to fit the sliders, and use
 
 This build uses circular knobs instead of sliders, and adds a 7-segment display showing the volume of the last adjusted knob. It also adds functionality to allow designating a knob to control the volume of whichever application is currently in focus. Those changes are available in Bupher's fork (link above). Very cool!
 
-![Bupher](./assets/community-builds/bupher.jpg)
+![Bupher](https://github.com/jax-b/deej/blob/master/assets/community-builds/bupher.jpg)
 
 ## Dimitar
 
@@ -24,4 +24,4 @@ This build uses circular knobs instead of sliders, and adds a 7-segment display 
 
 This build, based on the above 3D-printed enclosure by [/u/Aithorn](#uaithorn), adds onto it with additional holes drilled for fading LEDs and mute toggles. Their wiring is detailed in the schematic that Dimitar has kindly provided (link above). The sleek dark appearance, coupled with the differently colored knobs and LEDs, makes for a very professional look.
 
-![Dimitar](./assets/community-builds/dimitar.jpg)
+![Dimitar](https://github.com/jax-b/deej/raw/master/assets/community-builds/dimitar.jpg)
