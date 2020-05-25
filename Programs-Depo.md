@@ -1,4 +1,4 @@
-Here i a list of all the programs i have found in my travels
+Here is a list of all the programs i have found in my travels
 
 ## Browsers
 
